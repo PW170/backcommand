@@ -1,0 +1,10 @@
+name: BackCommand
+version: 1.0.0
+
+main: com.example.backcommand.BackCommandPlugin
+api-version: 1.20.4
+commands:
+  back:
+    description: Teleport to your last death location
+    usage: /back
+    permission: back.use
